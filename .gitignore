@@ -1,0 +1,17 @@
+# Build folders
+[Bb]in/
+[Oo]bj/
+Deploy/
+
+# VS files
+.vs/
+*.user
+*.suo
+*.userosscache
+
+# NuGet packages
+packages/
+
+# Test logs
+FileWatcherLog/
+ParseErrors/

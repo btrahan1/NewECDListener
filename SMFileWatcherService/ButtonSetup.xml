@@ -1,0 +1,40 @@
+﻿<?xml version="1.0" encoding="utf-8" ?>
+<ButtonConfigs>
+  <!--<ButtonConfig name="RECYCLER_CASH_TENDER"></ButtonConfig>-->
+  <!--<ButtonConfig name="CASH_DYNAMIC_5"></ButtonConfig>-->
+  <!--<ButtonConfig name="CASH_DYNAMIC_10"></ButtonConfig>-->
+  <!--<ButtonConfig name="CASH_DYNAMIC_20"></ButtonConfig>-->
+  <!--<ButtonConfig name="CASH_DYNAMIC_50"></ButtonConfig>-->
+  <!--<ButtonConfig name="CASH_DYNAMIC_100"></ButtonConfig>-->
+  <!--<ButtonConfig name="CASH_DYNAMIC_NEXT"></ButtonConfig>-->
+  <!--<ButtonConfig name="CASH_DYNAMIC_EXACT"></ButtonConfig>-->
+  <!--<ButtonConfig name="CASH_ENTER"></ButtonConfig>-->
+  <!--<ButtonConfig name="CASH_CANCEL"></ButtonConfig>-->
+  <!--<ButtonConfig name="CASH_KEY_1"></ButtonConfig>-->
+  <!--<ButtonConfig name="CASH_KEY_2"></ButtonConfig>-->
+  <!--<ButtonConfig name="CASH_KEY_3"></ButtonConfig>-->
+  <!--<ButtonConfig name="CASH_KEY_4"></ButtonConfig>-->
+  <!--<ButtonConfig name="CASH_KEY_5"></ButtonConfig>-->
+  <!--<ButtonConfig name="CASH_KEY_6"></ButtonConfig>-->
+  <!--<ButtonConfig name="CASH_KEY_7"></ButtonConfig>-->
+  <!--<ButtonConfig name="CASH_KEY_8"></ButtonConfig>-->
+  <!--<ButtonConfig name="CASH_KEY_9"></ButtonConfig>-->
+  <!--<ButtonConfig name="CASH_KEY_0"></ButtonConfig>-->
+  <!--<ButtonConfig name="CASH_KEY_00"></ButtonConfig>-->
+  <!--<ButtonConfig name="CASH_KEY_CLEAR"></ButtonConfig>-->
+  <!--<ButtonConfig name="END_SHIFT"></ButtonConfig>-->
+  <!--<ButtonConfig name="CHECK_TENDER"></ButtonConfig>-->
+  <!--<ButtonConfig name="CASH_KEY_CLEAR"></ButtonConfig>-->
+  <!--<ButtonConfig name="REFUND"></ButtonConfig>-->
+  <!--<ButtonConfig name="YES"></ButtonConfig>-->
+  <!--<ButtonConfig name="NO"></ButtonConfig>-->
+  <!--<ButtonConfig name="REASONCODE_CANCEL"></ButtonConfig>-->
+  <!--<ButtonConfig name="REASONCODE_UP"></ButtonConfig>-->
+  <!--<ButtonConfig name="REASONCODE_DOWN"></ButtonConfig>-->
+  <!--<ButtonConfig name="CASH_TENDER"></ButtonConfig>-->
+  <!--<ButtonConfig name="WAIT_ON_RECYCLER"></ButtonConfig>-->
+  <!--<ButtonConfig name="FUEL_PREPAY_REFUND"></ButtonConfig>-->
+  <!--<ButtonConfig name="PAY_OUT"></ButtonConfig>-->
+  <!--<ButtonConfig name="GO_BACK"></ButtonConfig>-->
+ 
+</ButtonConfigs>
